@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>User Page</title>
+  </head>
+  <body>
+    <div
+      style="
+        height: 100vh;
+        width: 100vw;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+      "
+    >
+      <h1>All the Users</h1>
+      <ul>
+        <% users.forEach(user => { %>
+        <li><%= user.username %> - <%= user.email %></li>
+        <% }) %>
+      </ul>
+    </div>
+  </body>
+</html>
